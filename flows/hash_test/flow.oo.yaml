@@ -1,0 +1,53 @@
+title: "Hash Calculator and Comparator Test"
+nodes:
+  - node_id: hash_calc#1
+    task: self::hash_calculator
+    inputs_from:
+      - handle: file_path
+        value: "/app/workspace/package.json"
+      - handle: algorithm
+        value: "SHA-256"
+
+  - node_id: hash_calc#2
+    task: self::hash_calculator
+    inputs_from:
+      - handle: file_path
+        value: "/app/workspace/package.json"
+      - handle: algorithm
+        value: "MD5"
+
+  - node_id: hash_compare#1
+    task: self::hash_comparator
+    inputs_from:
+      - handle: comparison_mode
+        value: "hash_values"
+      - handle: hash1
+        from_node:
+          - node_id: hash_calc#1
+            output_handle: hash_value
+      - handle: hash2
+        from_node:
+          - node_id: hash_calc#1
+            output_handle: hash_value
+      - handle: algorithm
+        value: "SHA-256"
+      - handle: file1
+        value:
+      - handle: file2
+        value:
+
+  - node_id: hash_compare#2
+    task: self::hash_comparator
+    inputs_from:
+      - handle: comparison_mode
+        value: "files"
+      - handle: file1
+        value: "/app/workspace/package.json"
+      - handle: file2
+        value: "/app/workspace/package.json"
+      - handle: algorithm
+        value: "SHA-1"
+      - handle: hash1
+        value:
+      - handle: hash2
+        value:

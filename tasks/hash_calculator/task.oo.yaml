@@ -1,0 +1,50 @@
+inputs_def:
+  - handle: file_path
+    description: "Select the file to calculate hash"
+    json_schema:
+      type: string
+      ui:
+        widget: file
+    nullable: false
+
+  - handle: algorithm
+    description: "Select hash algorithm"
+    json_schema:
+      type: string
+      enum:
+        - "MD5"
+        - "SHA-1"
+        - "SHA-256"
+    value: "SHA-256"
+    nullable: false
+
+outputs_def:
+  - handle: file_path
+    description: "Path of the processed file"
+    json_schema:
+      type: string
+
+  - handle: algorithm
+    description: "Hash algorithm used"
+    json_schema:
+      type: string
+
+  - handle: hash_value
+    description: "Calculated hash value"
+    json_schema:
+      type: string
+
+  - handle: file_size
+    description: "File size in bytes"
+    json_schema:
+      type: number
+
+executor:
+  name: python
+  options:
+    entry: __init__.py
+    spawn: false
+
+title: "File Hash Calculator"
+icon: ":carbon:calculator:"
+description: "Calculate hash values (MD5, SHA-1, SHA-256) for files"

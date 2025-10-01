@@ -1,0 +1,3 @@
+This is a different test file for hash calculation.
+It contains different sample text to test hash algorithms.
+The hash values should be different from test_file1.txt.

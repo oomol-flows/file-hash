@@ -1,0 +1,11 @@
+version: 0.0.1
+scripts:
+  bootstrap: |
+    npm install
+    poetry install --no-root
+icon: ./icon.png
+name: file-hash
+repository: https://github.com/oomol-flows/file-hash.git
+releaseNotes: init
+displayName: "%file-hash%"
+description: "%a-simple-and-powerful-toolkit-for-verifying-file-integrity-using%"

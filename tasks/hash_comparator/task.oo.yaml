@@ -1,0 +1,84 @@
+inputs_def:
+  - handle: comparison_mode
+    description: "Comparison mode: compare hash values directly or compare files"
+    json_schema:
+      type: string
+      enum: ["hash_values", "files"]
+    value: "hash_values"
+    nullable: false
+
+  - handle: hash1
+    description: "First hash value (required when mode is hash_values)"
+    json_schema:
+      type: string
+    value: null
+    nullable: true
+
+  - handle: hash2
+    description: "Second hash value (required when mode is hash_values)"
+    json_schema:
+      type: string
+    value: null
+    nullable: true
+
+  - handle: file1
+    description: "First file path (required when mode is files)"
+    json_schema:
+      type: string
+      ui:
+        widget: file
+    value: null
+    nullable: true
+
+  - handle: file2
+    description: "Second file path (required when mode is files)"
+    json_schema:
+      type: string
+      ui:
+        widget: file
+    value: null
+    nullable: true
+
+  - handle: algorithm
+    description: "Hash algorithm to use (required when mode is files)"
+    json_schema:
+      type: string
+      enum: ["MD5", "SHA-1", "SHA-256"]
+    value: "SHA-256"
+    nullable: false
+
+outputs_def:
+  - handle: match
+    description: "Whether the hash values match"
+    json_schema:
+      type: boolean
+
+  - handle: hash1
+    description: "First hash value"
+    json_schema:
+      type: string
+
+  - handle: hash2
+    description: "Second hash value"
+    json_schema:
+      type: string
+
+  - handle: algorithm
+    description: "Hash algorithm used"
+    json_schema:
+      type: string
+
+  - handle: comparison_mode
+    description: "Comparison mode used"
+    json_schema:
+      type: string
+
+executor:
+  name: python
+  options:
+    entry: __init__.py
+    spawn: false
+
+title: "Hash Comparator"
+icon: ":carbon:compare:"
+description: "Compare hash values or calculate and compare hash values of two files"

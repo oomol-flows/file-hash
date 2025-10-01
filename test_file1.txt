@@ -1,0 +1,3 @@
+This is a test file for hash calculation.
+It contains some sample text to test hash algorithms.
+MD5, SHA-1, and SHA-256 should all produce different hash values.
