@@ -1,4 +1,4 @@
-title: "Hash Calculator and Comparator Test"
+title: "%hash-calculator-and-comparator-test%"
 nodes:
   - node_id: hash_calc#1
     task: self::hash_calculator
@@ -35,6 +35,7 @@ nodes:
         value:
       - handle: file2
         value:
+
 
   - node_id: hash_compare#2
     task: self::hash_comparator

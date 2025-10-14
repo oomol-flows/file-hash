@@ -1,4 +1,17 @@
 {
   "file-hash": "File Hash",
-  "a-simple-and-powerful-toolkit-for-verifying-file-integrity-using": "A simple and powerful toolkit for verifying file integrity using cryptographic hash functions. This project provides easy-to-use building blocks for calculating and comparing file hash values, ensuring data integrity and detecting file changes."
+  "a-simple-and-powerful-toolkit-for-verifying-file-integrity-using": "A simple and powerful toolkit for verifying file integrity using cryptographic hash functions. This project provides easy-to-use building blocks for calculating and comparing file hash values, ensuring data integrity and detecting file changes.",
+  "hash-calculator-and-comparator-test": "Hash Calculator and Comparator Test",
+  "file-hash-calculator": "File Hash Calculator",
+  "calculate-hash-values-md5-sha-1-sha-256-for-files": "Calculate hash values (MD5, SHA-1, SHA-256) for files",
+  "select-the-file-to-calculate-hash": "Select the file to calculate hash",
+  "select-hash-algorithm": "Select hash algorithm",
+  "hash-comparator": "Hash Comparator",
+  "compare-hash-values-or-calculate-and-compare-hash-values-of-two": "Compare hash values or calculate and compare hash values of two files",
+  "comparison-mode-compare-hash-values-directly-or-compare-files": "Comparison mode: compare hash values directly or compare files",
+  "first-hash-value-required-when-mode-is-hash_values": "First hash value (required when mode is hash_values)",
+  "second-hash-value-required-when-mode-is-hash_values": "Second hash value (required when mode is hash_values)",
+  "first-file-path-required-when-mode-is-files": "First file path (required when mode is files)",
+  "second-file-path-required-when-mode-is-files": "Second file path (required when mode is files)",
+  "hash-algorithm-to-use-required-when-mode-is-files": "Hash algorithm to use (required when mode is files)"
 }

@@ -1,50 +1,55 @@
 inputs_def:
   - handle: comparison_mode
-    description: "Comparison mode: compare hash values directly or compare files"
+    description: "%comparison-mode-compare-hash-values-directly-or-compare-files%"
     json_schema:
       type: string
-      enum: ["hash_values", "files"]
-    value: "hash_values"
+      enum:
+        - "hash_values"
+        - "files"
+    value: hash_values
     nullable: false
 
   - handle: hash1
-    description: "First hash value (required when mode is hash_values)"
+    description: "%first-hash-value-required-when-mode-is-hash_values%"
     json_schema:
       type: string
-    value: null
+    value:
     nullable: true
 
   - handle: hash2
-    description: "Second hash value (required when mode is hash_values)"
+    description: "%second-hash-value-required-when-mode-is-hash_values%"
     json_schema:
       type: string
-    value: null
+    value:
     nullable: true
 
   - handle: file1
-    description: "First file path (required when mode is files)"
+    description: "%first-file-path-required-when-mode-is-files%"
     json_schema:
       type: string
       ui:
         widget: file
-    value: null
+    value:
     nullable: true
 
   - handle: file2
-    description: "Second file path (required when mode is files)"
+    description: "%second-file-path-required-when-mode-is-files%"
     json_schema:
       type: string
       ui:
         widget: file
-    value: null
+    value:
     nullable: true
 
   - handle: algorithm
-    description: "Hash algorithm to use (required when mode is files)"
+    description: "%hash-algorithm-to-use-required-when-mode-is-files%"
     json_schema:
       type: string
-      enum: ["MD5", "SHA-1", "SHA-256"]
-    value: "SHA-256"
+      enum:
+        - "MD5"
+        - "SHA-1"
+        - "SHA-256"
+    value: SHA-256
     nullable: false
 
 outputs_def:
@@ -79,6 +84,6 @@ executor:
     entry: __init__.py
     spawn: false
 
-title: "Hash Comparator"
+title: "%hash-comparator%"
 icon: ":carbon:compare:"
-description: "Compare hash values or calculate and compare hash values of two files"
+description: "%compare-hash-values-or-calculate-and-compare-hash-values-of-two%"
